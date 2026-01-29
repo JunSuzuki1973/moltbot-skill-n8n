@@ -1,0 +1,13 @@
+# Ignore actual config file with API keys
+n8n-config.json
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+{
+  "apiUrl": "https://your-n8n-instance.com/api/v1",
+  "apiKey": "YOUR_N8N_API_KEY_HERE"
+}
